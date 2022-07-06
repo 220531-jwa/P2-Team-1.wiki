@@ -8,4 +8,4 @@ current velocity/proposed velocity for sprint
 ## Goals
 - Sprint until the 10th
 - Our goal is to have a functional front-end back-end of the buyer with mock inventory
--- d
+-> dsa
