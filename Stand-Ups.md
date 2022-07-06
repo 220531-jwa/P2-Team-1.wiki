@@ -1,1 +1,0 @@
-Stand-Up Meeting Logs
