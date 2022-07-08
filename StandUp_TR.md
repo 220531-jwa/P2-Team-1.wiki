@@ -11,4 +11,4 @@
 ## Jully 8th, 2022
 - Yesterday:  Got both User Stories set up
 - Today: Test the User Stories (including test cases with cucumber and junit)
-Roadblocks: Git repo is messed up (too many differences in all of our branches)
+- Roadblocks: Git repo is messed up (too many differences in all of our branches)
