@@ -1,0 +1,5 @@
+#Goals
+
+#Discussed Information
+
+#Velocity
