@@ -13,4 +13,9 @@
 ## July 8th, 2022 
 * Fixed issues with Git and branching
 * Finished Login feature 
-* Tested features: 
+* Tested features
+
+## July 11th, 2022
+* Yesterday: finished login (both back and front end)
+* Today: Assign user stories and test others' work
+* Roadblocks: Sleep deprivation + having lost a team member
