@@ -10,7 +10,7 @@
 - Today: revise work to do in a team meeting and write the cucumber tests.
 - Roadblocks: None
 
-##July 12, 2022
+## July 12, 2022
 - Yesterday: Completed A3 and B10
 - Today: Finish the cucumber tests and work on S5 once the seller item list page is finished.
 - Roadblocks: none
