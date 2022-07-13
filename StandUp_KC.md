@@ -24,3 +24,8 @@
 * Yesterday: worked on checkout stuff frontend 
 * Today: Finished up checkout stuff (minus testing troubleshooting) 
 * Roadblocks: messed up cucumber tests and stuff like that.
+
+## July 13th, 2022 
+* Yesterday: worked on bug fixes
+* Today: working on seller create account + login for both seller and admin 
+* Roadblocks: merge conflicts and punctuation issues 
