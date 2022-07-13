@@ -14,3 +14,8 @@
 - Yesterday: Completed A3 and B10
 - Today: Finish the cucumber tests and work on S5 once the seller item list page is finished.
 - Roadblocks: none
+
+## July 13, 2022
+- Yesterday: Was able to finish all but 1 story and fix the cucumber tests
+- Today: Finalize stories and start on more tests
+- Roadblocks: none
