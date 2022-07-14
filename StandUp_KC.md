@@ -29,3 +29,8 @@
 * Yesterday: worked on bug fixes
 * Today: working on seller create account + login for both seller and admin 
 * Roadblocks: merge conflicts and punctuation issues 
+
+## July 14th, 2022 
+* Yesterday: got seller create account + seller/admin login done, worked on create an item 
+* Today: debug create an item test 
+* Roadblocks: selenium being mean >:(
