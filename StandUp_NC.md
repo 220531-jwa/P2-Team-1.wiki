@@ -19,3 +19,8 @@
 - Yesterday: Was able to finish all but 1 story and fix the cucumber tests
 - Today: Finalize stories and start on more tests
 - Roadblocks: none
+
+## July 14, 2022
+- Yesterday: wrote tests completed last story
+- Today: work on the rest of my tests and the stretch goals
+- Roadblocks: none
