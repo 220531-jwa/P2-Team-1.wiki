@@ -16,3 +16,15 @@
 - Over the Weekend: Got The Item Page fully functioning
 - Today: Finish my User Story for Buyer
 - Roadblock: Undefined errors associated with JS arrays
+## July 12th, 2022
+- Yesterday: Finished Buyer Stories
+- Today: Start on Seller / Admin Stories
+- Roadblocks: None
+## July 13th, 2022
+- Yesterday: Started on Seller / Admin Stories
+- Today: Complete MVP Functionality for Seller / Admin Stories
+- Roadblocks: Very Hot in Texas
+## July 14th, 2022
+- Yesterday: Completed Seller / Admin stories with Nathan's help
+- Today: Get my tests working for Feature File & Consolidate
+- Roadblocks: Git Merging and lack of testing experience
